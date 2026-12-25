@@ -1,0 +1,8 @@
+html
+Merry Christmas Vandhana * { box-sizing: border-box; } body { margin: 0; min-height: 100vh; display: flex; justify-content: center; align-items: center; font-family: Arial, sans-serif; background: linear-gradient(135deg, #071a12, #b30000); color: white; text-align: center; overflow: hidden; } .card { width: 90%; max-width: 500px; padding: 40px 25px; border-radius: 25px; background: rgba(255,255,255, 0.12); backdrop-filter: blur(10px); box-shadow: 0 10px 40px rgba(0,0,0,0.4); } .tree { font-size: 70px; margin-bottom: 10px; } h1 { font-size: 38px; margin: 10px 0; color: #fff; } h2 { font-size: 30px; color: #ffd700; margin: 15px 0; } p { font-size: 18px; line-height: 1.6; } .wish { margin-top: 25px; font-size: 16px; color: #ffecec; } .snow { position: fixed; top: -10px; color: white; font-size: 20px; animation: fall linear infinite; } @keyframes fall { to { transform: translateY(110vh); } } 
+🎄
+Merry Christmas
+Vandhana ❤️
+May your Christmas be filled with happiness, beautiful moments and lots of smiles. ✨
+🎁 A special Christmas surprise just for you 🎅
+❄️
